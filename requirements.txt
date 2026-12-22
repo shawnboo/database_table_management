@@ -1,0 +1,7 @@
+# 与脚本 launch() 的运行依赖范围一致；不是完整锁文件。
+streamlit>=1.40,<2
+oracledb>=3.4,<4
+pandas>=2.2,<3
+openpyxl>=3.1,<4
+jinja2>=3.1,<4
+PyMySQL[rsa]>=1.1,<2

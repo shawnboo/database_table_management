@@ -1,0 +1,159 @@
+{
+  "package_schema_version": 1,
+  "tool_version": "v12",
+  "prepared_on": "2026-12-22",
+  "source_sha256": "0c16d4734de07db778f7b65d5ec1265440d13c57ccf2f719c0742419ba9736f8",
+  "source_business_logic_preserved": true,
+  "source_example_defaults_sanitized": true,
+  "license_selected": false,
+  "real_database_integration_tested": false,
+  "github_ci_executed": false,
+  "offline_unit_tests_passed": 27,
+  "official_action_commits": {
+    "actions/checkout": "d23441a48e516b6c34aea4fa41551a30e30af803",
+    "actions/setup-python": "ece7cb06caefa5fff74198d8649806c4678c61a1"
+  },
+  "total_files_including_manifest": 29,
+  "files": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "bytes": 586,
+      "sha256": "959b97a3a4827bb78b0e8eabc4cc527c7c33c445099bb7eae850f6716d0e3218"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+      "bytes": 296,
+      "sha256": "4c8f8663d572ed49f4367c65a44ed73cb950b7fc1ed9a05ee8ac4e083ab000cb"
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "bytes": 289,
+      "sha256": "018bf4284318f0cbcc06c090fd522f9c55ffde575989520a818533fdbdaadb77"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "bytes": 856,
+      "sha256": "76a70805cf2aedaff41f284b3ae7bb5430ecdbbc49b4ee128c5aed463689c687"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 754,
+      "sha256": "0be3a893ced9eba103199ac568e04e556d8049ffc6a42dc189d455803c04e982"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 1067,
+      "sha256": "6406680907a59059c233635e789f1083c99d5ecfeb606d580d6e452e26b21942"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 864,
+      "sha256": "00ee78dd2d93c6dab6acf2801e836bf9a4cacaa375fb3a64ce2c19d025dfc48d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6470,
+      "sha256": "6ac3feb00bc282fb18542da4a7453e870aac37e6beac5cfb8ee5a0fe418baebc"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 1523,
+      "sha256": "cf82b2d6f42994a7426131b2073af5670fe147b7dd9b02cb4cfb8fe8126e7e88"
+    },
+    {
+      "path": "database_tool_v12.py",
+      "bytes": 265187,
+      "sha256": "0c16d4734de07db778f7b65d5ec1265440d13c57ccf2f719c0742419ba9736f8"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "bytes": 2943,
+      "sha256": "e012d0c49bcb951e632e3eff4b8f326e135a1118a6a81f9a33908995f1be11d8"
+    },
+    {
+      "path": "docs/EXCEL_FORMATS.md",
+      "bytes": 2873,
+      "sha256": "e9ba1ec5b4d337c8852cb2edaaadf40f7ed97fa3051b25e4bad87713eebfc696"
+    },
+    {
+      "path": "docs/GITHUB_PUBLISH.md",
+      "bytes": 3640,
+      "sha256": "d88b6e2fbdaecf93b8ffb2560ce7c059e04518298bfe81e737d02acc7986555e"
+    },
+    {
+      "path": "docs/KNOWN_ISSUES.md",
+      "bytes": 2689,
+      "sha256": "16abbb4b93f9c2ca4c7dfb79eed56193ed98b0a00c32ffb22f07f276e99a5a80"
+    },
+    {
+      "path": "docs/LICENSING.md",
+      "bytes": 935,
+      "sha256": "922cca91fea9aeca1537ef3e3657d2e82d93572303d54579848b5b0f31b3547e"
+    },
+    {
+      "path": "docs/OPERATIONS.md",
+      "bytes": 3338,
+      "sha256": "f65694389659ebd73d4c0553542595cebe4415ec6b5abc493f83222e4b6eefbf"
+    },
+    {
+      "path": "docs/USER_GUIDE.md",
+      "bytes": 9162,
+      "sha256": "19c336cedbc67de930fea578d8414f43033a3d11845f03b886c2352d42b22cf3"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "bytes": 1467,
+      "sha256": "4bbaa53c1298eb2ef5d60433df594503bd3bee90e349b93ea907adcc689ba423"
+    },
+    {
+      "path": "examples/README.md",
+      "bytes": 769,
+      "sha256": "51146d142f1a4d17bd443adb43e87d93bd0eedaee17a06784d457d2a25c51a79"
+    },
+    {
+      "path": "examples/candidates_CHANNEL.xlsx",
+      "bytes": 5016,
+      "sha256": "b0c8c9e7209fb8ec167538a5e4bec26c81c73999a8173dc1fd0ae2121e3f731c"
+    },
+    {
+      "path": "examples/create_table_sample.csv",
+      "bytes": 134,
+      "sha256": "43239f8d3d0b1c1fa85ca6294448c84f9b9d4540b73a74d83acfbd2c74ffdadd"
+    },
+    {
+      "path": "examples/mysql_procedure_body.sql",
+      "bytes": 111,
+      "sha256": "b47ad4083d393eac8bbaf019413afe763ce3391d26ab47e6eda5ed4111fcab68"
+    },
+    {
+      "path": "examples/oracle_procedure_body.sql",
+      "bytes": 106,
+      "sha256": "70ab6a270006f50e7ac9fe023af61a0f77aeca34fd4b669955d60c0ef183d0e0"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 180,
+      "sha256": "ab78e8f11a25af42116c90ace7e2b0408f55e24e1eb65d7dea7489cdb0bef7b0"
+    },
+    {
+      "path": "tests/__init__.py",
+      "bytes": 71,
+      "sha256": "b46b71c38929d5c75b0246655d35ab1e5d96e849398d2eb000be549adf958e90"
+    },
+    {
+      "path": "tests/helpers.py",
+      "bytes": 3096,
+      "sha256": "d89b873790a766217b8ed048c4f6b55e0ec85069a491218836fa21bcbb34222c"
+    },
+    {
+      "path": "tests/test_files_and_transactions.py",
+      "bytes": 5228,
+      "sha256": "73b45c76c7ab2c9259b2fa5c9f72f6c3abaa4512d506ffc9e0c0de7597d2243c"
+    },
+    {
+      "path": "tests/test_simulation.py",
+      "bytes": 5413,
+      "sha256": "f60de22f6c79fb4eff0867879d14f1d0387d473c08164632bab9b44c14ae2251"
+    }
+  ]
+}
